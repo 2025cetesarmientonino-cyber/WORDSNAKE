@@ -1,0 +1,171 @@
+word,category,language,clue,definition
+PLANET,Science,English,Orbits a star,A large celestial body that revolves around a star.
+ALGORITHM,Technology,English,Step by step instructions,A sequence of steps used to solve a problem.
+FRACTION,Mathematics,English,Part of a whole,A number representing part of a whole.
+DEMOCRACY,Government,English,Rule by the people,A system of government where people have a voice.
+ECOSYSTEM,Biology,English,Living things and environment,A community of organisms interacting with their environment.
+HISTORY,General Knowledge,English,Study of the past,The study of past events.
+BAYANI,Filipino,Filipino,Tao nga adunay dakong kaisog,Isang taong nagpapakita ng katapangan at pagmamahal sa bayan.
+GRAVITY,Science,English,Keeps us on the ground,The force that pulls objects toward each other and toward the Earth.
+ATOM,Science,English,Smallest unit of an element,The basic building block of matter made of protons and neutrons and electrons.
+ENERGY,Science,English,Needed to do work,The ability to do work or cause change.
+MAGNET,Science,English,Attracts iron,An object that produces a field that pulls on iron and similar metals.
+VOLCANO,Science,English,Mountain that erupts,An opening in the Earth's crust where lava and gas escape.
+OXYGEN,Science,English,We breathe it in,A gas in the air that living things need to survive.
+MOLECULE,Science,English,Atoms joined together,A group of atoms bonded together.
+FRICTION,Science,English,Slows sliding objects,The force that resists motion between two surfaces in contact.
+GALAXY,Science,English,Home of billions of stars,A huge system of stars and gas and dust held together by gravity.
+ELECTRON,Science,English,Tiny negative particle,A particle with a negative charge that orbits the nucleus of an atom.
+COMPUTER,Technology,English,Electronic machine,A machine that processes data by following instructions.
+INTERNET,Technology,English,Worldwide network,A global network that connects computers and devices.
+BROWSER,Technology,English,Used to visit websites,A program used to view pages on the web.
+PASSWORD,Technology,English,Secret to log in,A secret word or phrase used to prove your identity.
+DATABASE,Technology,English,Organized stored data,A structured collection of data stored in a computer.
+SOFTWARE,Technology,English,Programs on a device,Instructions and programs that tell hardware what to do.
+NETWORK,Technology,English,Connected devices,A group of computers linked together to share information.
+KEYBOARD,Technology,English,Typing device,A set of keys used to enter text into a computer.
+PROCESSOR,Technology,English,Brain of the computer,The part of a computer that carries out instructions.
+BINARY,Technology,English,Only zeros and ones,A number system that uses only two digits.
+ANGLE,Mathematics,English,Formed where two lines meet,The space between two lines that meet at a point.
+TRIANGLE,Mathematics,English,Three sides,A shape with three sides and three angles.
+PERIMETER,Mathematics,English,Distance around a shape,The total length of the boundary of a shape.
+DECIMAL,Mathematics,English,Uses a point,A number that uses a point to show parts smaller than one.
+EQUATION,Mathematics,English,Has an equals sign,A statement that two expressions are equal.
+PERCENT,Mathematics,English,Out of one hundred,A part of a whole expressed as a number out of 100.
+GEOMETRY,Mathematics,English,Study of shapes,The branch of mathematics about shapes and sizes and space.
+MULTIPLY,Mathematics,English,Repeated addition,To add a number to itself a certain number of times.
+AVERAGE,Mathematics,English,Sum divided by the count,A value found by adding numbers and dividing by how many there are.
+DIAMETER,Mathematics,English,Line across a circle,A straight line through the center of a circle from edge to edge.
+NEURON,Biology,English,Nerve cell,A cell that carries messages through the nervous system.
+ORGANISM,Biology,English,Any living thing,An individual living thing such as a plant or an animal.
+BACTERIA,Biology,English,Tiny single-celled life,Microscopic single-celled organisms found almost everywhere.
+SKELETON,Biology,English,Framework of bones,The bony structure that supports the body.
+MUSCLE,Biology,English,Helps the body move,Tissue that contracts to produce movement.
+PROTEIN,Biology,English,Builds body tissue,A nutrient made of amino acids that builds and repairs the body.
+CHROMOSOME,Biology,English,Carries genes,A structure in cells that carries genetic information.
+HABITAT,Biology,English,Where an animal lives,The natural home of a plant or an animal.
+VACCINE,Biology,English,Protects against disease,A medicine that prepares the body to fight a disease.
+ENZYME,Biology,English,Speeds up reactions,A protein that speeds up chemical reactions in living things.
+EMPIRE,History,English,Many lands under one ruler,A group of nations or territories ruled by one authority.
+REVOLUTION,History,English,Sudden big change,A major change in government or society often through force.
+PYRAMID,History,English,Ancient Egyptian tomb,A huge stone structure with triangular sides built as a tomb.
+RENAISSANCE,History,English,Rebirth of art and learning,A period of renewed interest in art and science in Europe.
+COLONY,History,English,Territory ruled by another country,A region controlled and settled by a distant nation.
+ARTIFACT,History,English,Object from the past,A man-made object of historical interest.
+DYNASTY,History,English,Rulers from one family,A series of rulers who belong to the same family.
+CIVILIZATION,History,English,Advanced human society,A complex society with cities and government and culture.
+TREATY,History,English,Agreement between nations,A formal written agreement between countries.
+MONARCHY,History,English,Ruled by a king or queen,A system of government headed by a king or queen.
+CONTINENT,Geography,English,Very large landmass,One of the seven large land areas of the Earth.
+ISLAND,Geography,English,Surrounded by water,A piece of land completely surrounded by water.
+PENINSULA,Geography,English,Water on three sides,A piece of land surrounded by water on most sides.
+EQUATOR,Geography,English,Imaginary line around Earth,The imaginary line that divides the Earth into north and south halves.
+ARCHIPELAGO,Geography,English,Group of islands,A chain or cluster of many islands.
+DESERT,Geography,English,Very dry land,A region that receives very little rainfall.
+GLACIER,Geography,English,Slow river of ice,A huge mass of ice that moves slowly over land.
+LATITUDE,Geography,English,Lines measured north and south,The distance of a place north or south of the equator.
+CLIMATE,Geography,English,Long-term weather pattern,The usual weather of a place over many years.
+CAPITAL,Geography,English,Seat of a country's government,The city where a country's government is based.
+CONSTITUTION,Government,English,Supreme law of a country,The set of basic laws that defines how a country is governed.
+SENATE,Government,English,Upper house of lawmakers,A part of a legislature made up of elected senators.
+CITIZEN,Government,English,Member of a nation,A person who legally belongs to a country.
+ELECTION,Government,English,People cast their votes,A process in which people vote to choose their leaders.
+PRESIDENT,Government,English,Head of a republic,The elected leader of a country in many governments.
+MAYOR,Government,English,Leader of a city,The elected head of a city or town government.
+BUDGET,Government,English,Plan for spending money,A plan that shows expected income and spending.
+JUSTICE,Government,English,Fairness under the law,The fair treatment of people according to the law.
+LEGISLATURE,Government,English,Makes the laws,The group of people with the power to make laws.
+REPUBLIC,Government,English,Power held by the people,A country where citizens elect representatives to govern.
+NOVEL,Literature,English,Long fictional story,A long written story about imaginary people and events.
+POETRY,Literature,English,Written in verses,Writing that uses rhythm and imagery to express ideas and feelings.
+METAPHOR,Literature,English,Says one thing is another,A figure of speech that describes something as if it were another thing.
+AUTHOR,Literature,English,Writes the book,The person who writes a book or article.
+CHARACTER,Literature,English,Person in a story,A person or animal that takes part in a story.
+PLOT,Literature,English,What happens in the story,The sequence of events in a story.
+SIMILE,Literature,English,Comparison using like or as,A figure of speech that compares two things using like or as.
+FABLE,Literature,English,Short story with a moral,A short tale that teaches a lesson often with animal characters.
+NARRATOR,Literature,English,Tells the story,The voice that tells a story to the reader.
+BIOGRAPHY,Literature,English,Story of a real life,A written account of a person's life.
+LIBRARY,General Knowledge,English,Place full of books,A place where books and other materials are kept for reading and borrowing.
+CALENDAR,General Knowledge,English,Shows days and months,A chart that shows the days and weeks and months of a year.
+COMPASS,General Knowledge,English,Always points north,A tool that shows direction using a magnetic needle.
+MUSEUM,General Knowledge,English,Displays treasures of the past,A building where historical and cultural objects are displayed.
+PASSPORT,General Knowledge,English,Needed to travel abroad,An official document that identifies you when traveling to other countries.
+LANGUAGE,General Knowledge,English,Used to communicate,A system of words and sounds that people use to communicate.
+OLYMPICS,General Knowledge,English,Worldwide sports event,An international sports competition held every four years.
+ORCHESTRA,General Knowledge,English,Large group of musicians,A large group of musicians who play instruments together.
+VOLUNTEER,General Knowledge,English,Helps without pay,A person who offers help or service freely without payment.
+TELESCOPE,General Knowledge,English,Shows faraway stars,An instrument that makes distant objects look closer.
+BAHAY,Filipino,Filipino,Tirahan ng pamilya,Gusaling tinitirhan ng isang tao o pamilya.
+PAARALAN,Filipino,Filipino,Lugar ng pag-aaral,Lugar kung saan nag-aaral ang mga mag-aaral at nagtuturo ang mga guro.
+KAIBIGAN,Filipino,Filipino,Taong malapit sa puso,Taong may tapat na samahan at malasakit sa iyo.
+PAMILYA,Filipino,Filipino,Magulang at mga anak,Pangkat ng mga taong magkakadugo o magkakasamang namumuhay sa isang tahanan.
+KALAYAAN,Filipino,Filipino,Hindi alipin,Kalagayan ng pagiging malaya at walang pang-aapi.
+BAYANIHAN,Filipino,Filipino,Sama-samang pagtutulungan,Tradisyong Pilipino ng sama-samang pagtutulungan para sa isang gawain.
+WIKA,Filipino,Filipino,Gamit sa pakikipag-usap,Sistema ng mga salita at tunog na ginagamit sa pakikipag-ugnayan.
+GURO,Filipino,Filipino,Nagtuturo sa klase,Taong nagtuturo sa mga mag-aaral sa paaralan.
+LIBRO,Filipino,Filipino,Binabasa mo ito,Nakalimbag na mga pahinang pinagsama-sama na may nilalamang mababasa.
+KALIKASAN,Filipino,Filipino,Mga puno at ilog,Lahat ng likas na bagay sa mundo gaya ng kagubatan at dagat at hayop.
+PILIPINAS,Filipino,Filipino,Bansa ng pitong libong pulo,Bansang arkipelago sa Timog-Silangang Asya na may maraming pulo.
+ECLIPSE,Science,English,Moon hides the sun,An event when one celestial body blocks the light from another.
+THERMOMETER,Science,English,Measures temperature,An instrument used to measure how hot or cold something is.
+MINERAL,Science,English,Found in rocks,A natural solid substance that forms in the Earth.
+BATTERY,Science,English,Stores electric power,A device that stores chemical energy and converts it to electricity.
+ORBIT,Science,English,Path around a planet,The curved path of an object moving around another in space.
+EROSION,Science,English,Wind and water wear land away,The gradual wearing away of rock and soil by wind or water.
+PIXEL,Technology,English,Tiny dot on a screen,The smallest element of a digital image.
+FIREWALL,Technology,English,Blocks unwanted network traffic,A security system that controls incoming and outgoing network traffic.
+ROBOT,Technology,English,Programmable machine,A machine that can carry out tasks automatically.
+SERVER,Technology,English,Provides data to other computers,A computer that provides data or services to other computers.
+ENCRYPTION,Technology,English,Scrambles data to keep it secret,The process of turning information into a code to prevent unauthorized access.
+WEBSITE,Technology,English,Collection of web pages,A set of related pages found under one address on the internet.
+FACTOR,Mathematics,English,Divides a number evenly,A number that divides another number with no remainder.
+RADIUS,Mathematics,English,Center to the edge of a circle,The distance from the center of a circle to its edge.
+INTEGER,Mathematics,English,A whole number,A whole number that can be positive or negative or zero.
+PROBABILITY,Mathematics,English,Chance of something happening,A measure of how likely an event is to happen.
+SYMMETRY,Mathematics,English,Mirror image balance,A quality in which one half of a shape matches the other half.
+DIVISION,Mathematics,English,Splitting into equal groups,The operation of splitting a number into equal parts.
+PHOTOSYNTHESIS,Biology,English,Plants make food with light,The process plants use to turn sunlight and water and carbon dioxide into food.
+HERBIVORE,Biology,English,Eats only plants,An animal that eats only plants.
+PREDATOR,Biology,English,Hunts other animals,An animal that hunts and eats other animals.
+PLANKTON,Biology,English,Tiny drifting sea life,Tiny organisms that drift in oceans and lakes.
+EVOLUTION,Biology,English,Species change over time,The gradual change of living things over many generations.
+MAMMAL,Biology,English,Nurses its young,An animal that has hair or fur and feeds its young with milk.
+PHARAOH,History,English,Ruler of ancient Egypt,The title of a king in ancient Egypt.
+EXPLORER,History,English,Travels to unknown lands,A person who travels to discover new places.
+INDEPENDENCE,History,English,Freedom from outside rule,The state of being free from the control of another country.
+HERITAGE,History,English,Passed down from ancestors,Traditions and culture that are passed down through generations.
+MONUMENT,History,English,Built to honor a person or event,A structure built to remember a person or an important event.
+ANCIENT,History,English,From the distant past,Belonging to a time long ago in the distant past.
+MOUNTAIN,Geography,English,High landform,A large natural elevation of the Earth's surface rising above the land.
+PLATEAU,Geography,English,Flat highland,A flat area of land that stands higher than the land around it.
+DELTA,Geography,English,Where a river meets the sea,A landform created where a river splits and deposits sediment at its mouth.
+LAGOON,Geography,English,Shallow water by the sea,A shallow body of water separated from the sea by a reef or sandbar.
+HEMISPHERE,Geography,English,Half of the Earth,One half of the Earth such as the northern or southern half.
+TUNDRA,Geography,English,Cold treeless plain,A cold region where trees cannot grow because the ground is frozen.
+DIPLOMAT,Government,English,Represents a country abroad,An official who manages relations between countries.
+AMENDMENT,Government,English,Change to a law,A formal change or addition to a law or constitution.
+PARLIAMENT,Government,English,Lawmaking assembly,A national assembly that makes the laws of a country.
+TREASURY,Government,English,Holds government money,The department that manages the money of a government.
+VETO,Government,English,Power to reject a law,The right to refuse approval of a proposed law.
+TAXATION,Government,English,Money collected by the state,The system by which a government collects money from its people.
+SONNET,Literature,English,Fourteen line poem,A poem of fourteen lines with a fixed rhyme pattern.
+PROLOGUE,Literature,English,Opening part of a story,An introduction that comes before the main part of a story.
+DIALOGUE,Literature,English,Characters talking,A conversation between characters in a story or play.
+ESSAY,Literature,English,Short piece of nonfiction,A short piece of writing on a single topic.
+THEME,Literature,English,Central message of a story,The main idea or message in a work of literature.
+PROTAGONIST,Literature,English,Main character,The leading character in a story.
+ATLAS,General Knowledge,English,Book of maps,A book that contains maps of the world or its regions.
+FESTIVAL,General Knowledge,English,Community celebration,A special day or period of celebration for a community.
+ALPHABET,General Knowledge,English,A to Z,The set of letters used to write a language.
+INVENTOR,General Knowledge,English,Creates new devices,A person who creates something completely new.
+HARVEST,General Knowledge,English,Gathering ripe crops,The gathering of crops when they are ripe.
+MARATHON,General Knowledge,English,Very long race,A long distance running race of about forty two kilometers.
+PAGKAIN,Filipino,Filipino,Kinakain araw-araw,Anumang bagay na kinakain para magkaroon ng lakas.
+KAPITBAHAY,Filipino,Filipino,Nakatira sa malapit,Taong nakatira malapit sa iyong tahanan.
+TAGUMPAY,Filipino,Filipino,Resulta ng pagsisikap,Pagkamit ng layunin o pagkapanalo.
+KASAYSAYAN,Filipino,Filipino,Kuwento ng nakaraan,Pag-aaral at tala ng mga pangyayari noong unang panahon.
+KULTURA,Filipino,Filipino,Paraan ng pamumuhay ng bayan,Mga paniniwala at kaugalian at sining ng isang pangkat ng mga tao.
+DAGAT,Filipino,Filipino,Malawak na tubig-alat,Malaking katawan ng tubig-alat na nakapaligid sa mga lupain.
+BUNDOK,Filipino,Filipino,Mataas na anyong lupa,Napakataas na bahagi ng lupa na mas mataas kaysa burol.
+MAGSASAKA,Filipino,Filipino,Nagtatanim ng palay,Taong nagtatanim at nag-aalaga ng mga pananim.
